@@ -33,7 +33,7 @@
     "clsx": "catalog:",
     "concurrently": "^9.1.2",
     "date-fns": "^3.6.0",
-    "esbuild": "^0.27.3",
+    "esbuild": "^0.28.1",
     "framer-motion": "catalog:",
     "lucide-react": "catalog:",
     "react": "catalog:",
